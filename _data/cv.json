@@ -118,18 +118,25 @@
   "presentations": [],
   "teaching": [
     {
-      "course": "Data Structures",
-      "institution": "PPTI BCA (BCA Learning Institute)",
+      "institution": "PPTI BCA, PT Bank Central Asia Tbk (BCA)",
       "date": "2026",
       "role": "Instructor",
-      "description": "Full-semester course delivered in BCA's 30-month non-degree information technology program for high-school graduates."
+      "course": "Data Structures",
+      "description": "Full-semester course in BCA's information technology degree program (PPTI)."
     },
     {
-      "course": "Artificial Intelligence",
-      "institution": "PPTI BCA (BCA Learning Institute)",
+      "institution": "PPTI BCA, PT Bank Central Asia Tbk (BCA)",
       "date": "2026",
       "role": "Instructor",
-      "description": "Full-semester course delivered in BCA's 30-month non-degree information technology program for high-school graduates."
+      "course": "Artificial Intelligence",
+      "description": "Full-semester course in BCA's information technology degree program (PPTI)."
+    },
+    {
+      "institution": "PPTI BCA, PT Bank Central Asia Tbk (BCA)",
+      "date": "2026",
+      "role": "Instructor",
+      "course": "Data Mining",
+      "description": "14 sessions with RStudio and RapidMiner for 105 scholarship students."
     },
     {
       "course": "COMP6984001- Machine Learning Operations",
