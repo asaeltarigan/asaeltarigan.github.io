@@ -91,6 +91,7 @@ redirect_from:
   <li><strong>Session chair</strong> ICCSCI, International Conference on Computer Science and Computational Intelligence, 2024 - 2025</li>
   <li><strong>Peer reviewer</strong> EMACS Conference, 2024 - present</li>
   <li><strong>Organising committee</strong> ICPC Asia Pacific Championship, 2024 - 2026</li>
+  <li><strong>Adjudicator</strong> BINUS Robotics Cup 2026, Maker Innovation Space (MIS), BINUS University</li>
 </ul>
 
 <h2 class="cv-section">Honours and awards</h2>
