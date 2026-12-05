@@ -39,7 +39,9 @@
       "startDate": "",
       "endDate": "2024",
       "gpa": "3.95",
-      "courses": ["Summa Cum Laude"]
+      "courses": [
+        "Summa Cum Laude"
+      ]
     },
     {
       "institution": "Soegijapranata Catholic University",
@@ -48,26 +50,60 @@
       "startDate": "",
       "endDate": "2022",
       "gpa": null,
-      "courses": ["Best Graduate"]
+      "courses": [
+        "Best Graduate"
+      ]
     }
   ],
   "skills": [
-    { "name": "Python", "level": "" },
-    { "name": "Deep Learning (LSTM, GRU, Transformers)", "level": "" },
-    { "name": "MLOps & Self-hosting (FastAPI, uvicorn, systemd, cloudflared)", "level": "" },
-    { "name": "SQLite", "level": "" },
-    { "name": "Git & GitHub", "level": "" },
-    { "name": "LaTeX", "level": "" }
+    {
+      "name": "Python",
+      "level": ""
+    },
+    {
+      "name": "Deep Learning (LSTM, GRU, Transformers)",
+      "level": ""
+    },
+    {
+      "name": "MLOps & Self-hosting (FastAPI, uvicorn, systemd, cloudflared)",
+      "level": ""
+    },
+    {
+      "name": "SQLite",
+      "level": ""
+    },
+    {
+      "name": "Git & GitHub",
+      "level": ""
+    },
+    {
+      "name": "LaTeX",
+      "level": ""
+    }
   ],
   "languages": [
-    { "language": "Indonesian", "fluency": "Native" },
-    { "language": "English", "fluency": "Professional" }
+    {
+      "language": "Indonesian",
+      "fluency": "Native"
+    },
+    {
+      "language": "English",
+      "fluency": "Professional"
+    }
   ],
   "interests": [
-    { "name": "Natural Language Processing" },
-    { "name": "Large Language Models & RAG" },
-    { "name": "LLM Evaluation & Uncertainty" },
-    { "name": "Multimodal & Agentic AI" }
+    {
+      "name": "Natural Language Processing"
+    },
+    {
+      "name": "Large Language Models & RAG"
+    },
+    {
+      "name": "LLM Evaluation & Uncertainty"
+    },
+    {
+      "name": "Multimodal & Agentic AI"
+    }
   ],
   "references": [],
   "publications": [
@@ -81,6 +117,20 @@
   ],
   "presentations": [],
   "teaching": [
+    {
+      "course": "Data Structures",
+      "institution": "PPTI BCA (BCA Learning Institute)",
+      "date": "2026",
+      "role": "Instructor",
+      "description": "Full-semester course delivered in BCA's 30-month non-degree information technology program for high-school graduates."
+    },
+    {
+      "course": "Artificial Intelligence",
+      "institution": "PPTI BCA (BCA Learning Institute)",
+      "date": "2026",
+      "role": "Instructor",
+      "description": "Full-semester course delivered in BCA's 30-month non-degree information technology program for high-school graduates."
+    },
     {
       "course": "COMP6984001- Machine Learning Operations",
       "institution": "BINUS University",
