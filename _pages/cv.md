@@ -15,6 +15,8 @@ redirect_from:
 {% assign n_conf = pubs | where: "category", "conferences" | size %}
 {% assign n_pre = pubs | where: "category", "preprints" | size %}
 {% assign n_sup = pubs | where: "category", "supervised_projects" | size %}
+{% assign n_acc = pubs | where: "status", "accepted" | size %}
+{% assign n_conf_pub = n_conf | minus: n_acc %}
 
 <div class="cv-actions">
   <a class="btn btn--primary" href="{{ base_path }}/files/cv.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)</a>
@@ -23,9 +25,9 @@ redirect_from:
 
 <div class="cv-metrics">
   <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_journal }}</span><span class="cv-metrics__l">journal articles</span></div>
-  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_conf }}</span><span class="cv-metrics__l">conference papers</span></div>
-  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_sup }}</span><span class="cv-metrics__l">capstones supervised</span></div>
-  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_pre }}</span><span class="cv-metrics__l">preprint</span></div>
+  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_conf_pub }}</span><span class="cv-metrics__l">conference papers</span></div>
+  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_acc }}</span><span class="cv-metrics__l">accepted, forthcoming</span></div>
+  <div class="cv-metrics__item"><span class="cv-metrics__n">{{ n_pre }}</span><span class="cv-metrics__l">preprints</span></div>
 </div>
 
 <h2 class="cv-section">Featured work</h2>
