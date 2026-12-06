@@ -18,7 +18,7 @@ redirect_from:
 
 <div class="cv-actions">
   <a class="btn btn--primary" href="{{ base_path }}/files/cv.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)</a>
-  <span class="cv-actions__note">Updated November 2026</span>
+  <span class="cv-actions__note">Updated December 2026</span>
 </div>
 
 <div class="cv-metrics">
