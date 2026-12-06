@@ -62,7 +62,7 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
 <div class="bca-card">
   <div class="bca-card__head">
     <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
-    <h3 class="bca-card__role">Instructor, PPTI BCA</h3>
+    <h3 class="bca-card__role">Industrial Instructor, PPTI BCA</h3>
     <span class="bca-card__when">2026</span>
   </div>
   <ul class="bca-list">
