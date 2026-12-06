@@ -57,13 +57,13 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
 
 <h2 class="cv-section">Industrial Instructor</h2>
 
-<p>Alongside BINUS, I teach in BCA's information technology degree program.</p>
+<p>Alongside BINUS, I teach in PT Bank Central Asia Tbk's information technology degree program.</p>
 
 <div class="bca-card">
   <div class="bca-card__head">
     <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
     <h3 class="bca-card__role">Program Pendidikan Teknik Informatika (PPTI)</h3>
-    <span class="bca-card__when">2026</span>
+    <span class="bca-card__when">2025 &ndash; 2026</span>
   </div>
   <ul class="bca-list">
     <li><strong>Data Structures</strong><span>Taught in C, as an advancement of BINUS's Algorithm and Programming course.</span></li>
