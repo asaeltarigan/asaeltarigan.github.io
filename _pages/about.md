@@ -55,6 +55,23 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
 {% endfor %}
 </div>
 
+<h2 class="cv-section">Teaching at BCA</h2>
+
+<p>Alongside BINUS, I teach in PPTI BCA, the information technology degree program of PT Bank Central Asia Tbk.</p>
+
+<div class="bca-card">
+  <div class="bca-card__head">
+    <span class="bca-card__co">PT Bank Central Asia Tbk (BCA)</span>
+    <h3 class="bca-card__role">Instructor, PPTI BCA</h3>
+    <span class="bca-card__when">2026</span>
+  </div>
+  <ul class="bca-list">
+    <li><strong>Data Structures</strong><span>Taught in C, as an advancement of BINUS's Algorithm and Programming course.</span></li>
+    <li><strong>Artificial Intelligence</strong><span>Full-semester course in the program's information technology curriculum.</span></li>
+    <li><strong>Data Mining</strong><span>14 sessions with RStudio and RapidMiner for 105 scholarship students.</span></li>
+  </ul>
+</div>
+
 <h2 class="cv-section">Research interests</h2>
 
 <ul class="hp-interests">

@@ -1929,3 +1929,94 @@ html[data-theme="dark"] .cv-metrics__l { color: #a89c8b; }
 html[data-theme="dark"] .back-link { color: #a89c8b; }
 html[data-theme="dark"] .back-link:hover,
 html[data-theme="dark"] .back-link:focus { color: #f3ede4; border-bottom-color: rgba(168, 156, 139, 0.6); }
+
+/* --- Industry teaching card (PPTI BCA) --- */
+.bca-card {
+  background: linear-gradient(180deg, #fffefb 0%, #fdfaf5 100%);
+  border: 1px solid rgba(206, 188, 166, 0.5);
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(51, 50, 60, 0.05);
+  padding: 0.95rem 1.05rem 0.85rem;
+  margin-bottom: 1.4rem;
+}
+
+.bca-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.65rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(206, 188, 166, 0.45);
+}
+
+.bca-card__co {
+  font-size: 0.68rem;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: #7d5320;
+  background: #fbf1e1;
+  border: 1px solid rgba(206, 188, 166, 0.9);
+  border-radius: 6px;
+  padding: 0.12rem 0.42rem;
+}
+
+.bca-card__role {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.0rem;
+  font-weight: 700;
+  color: #2f2e38;
+}
+
+.bca-card__when {
+  margin-left: auto;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: #8a8079;
+}
+
+.bca-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bca-list li {
+  display: grid;
+  grid-template-columns: 11.5rem 1fr;
+  gap: 0.2rem 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px dashed rgba(206, 188, 166, 0.45);
+}
+
+.bca-list li:last-child { border-bottom: 0; padding-bottom: 0.15rem; }
+
+.bca-list strong {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #2f2e38;
+}
+
+.bca-list span {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: #6f6860;
+}
+
+@media (max-width: 640px) {
+  .bca-list li { grid-template-columns: 1fr; gap: 0.05rem; }
+  .bca-card__when { margin-left: 0; flex-basis: 100%; }
+}
+
+html[data-theme="dark"] .bca-card {
+  background: linear-gradient(180deg, #1b1a21 0%, #17161c 100%);
+  border-color: rgba(216, 185, 143, 0.22);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+html[data-theme="dark"] .bca-card__head { border-bottom-color: rgba(216, 185, 143, 0.22); }
+html[data-theme="dark"] .bca-card__co { background: rgba(150, 101, 44, 0.2); border-color: rgba(216, 185, 143, 0.4); color: #e2c393; }
+html[data-theme="dark"] .bca-card__role { color: #f3ede4; }
+html[data-theme="dark"] .bca-card__when { color: #a89c8b; }
+html[data-theme="dark"] .bca-list li { border-bottom-color: rgba(216, 185, 143, 0.2); }
+html[data-theme="dark"] .bca-list strong { color: #f3ede4; }
+html[data-theme="dark"] .bca-list span { color: #b9b2a6; }
