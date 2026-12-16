@@ -85,8 +85,8 @@ html[data-theme="dark"] .author__credentials { color: #94a3b8; }
   padding-top: 0.7rem;
 }
 
-@media (max-width: 768px) {
-  /* Mobile: sidebar stacks at top and scrolls WITH the page. MUST be static -
+@media (max-width: 924px) {
+  /* Mobile/tablet (phone + 769-924px window): sidebar stacks at top and scrolls WITH the page. MUST be static -
      leaving the desktop sticky active pins the short sidebar below the masthead
      and it rides over the reading content as you scroll (hit 9 Oct 2026). */
   .sidebar.sticky {
@@ -632,7 +632,7 @@ a:hover, a:focus { color: var(--ds-accent-strong); }
    stacks the sidebar full-width and needs no width override. The floated
    two-column layout also needs both widths set together or the main card wraps
    below the sidebar (hit 8 Oct 2026). */
-@media (min-width: 769px) {
+@media (min-width: 925px) {
   .sidebar { width: 19%; }
   .page, .archive { width: 79%; }
 }
@@ -724,7 +724,7 @@ html[data-theme="dark"] .page__footer { border-top-color: #22304d; }
 /* Tablet (900-1279px): show the author links directly (no Contact button), but
    let them wrap so the long entries fit the narrow ~128px sidebar instead of
    clipping or overflowing. */
-@media screen and (min-width: 900px) and (max-width: 1279px) {
+@media screen and (min-width: 925px) and (max-width: 1279px) {
   .sidebar .author__urls {
     display: block !important;
     position: relative;
