@@ -2,6 +2,7 @@
 layout: archive
 title: "Community Outreach"
 permalink: /community-outreach/
+description: "Workshops, training, and mentoring in AI and programming literacy delivered by Gabriel Asael Tarigan for schools, communities, and partner organisations."
 author_profile: true
 ---
 

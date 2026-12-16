@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Gabriel Asael Tarigan | Artificial Intelligence & Computer Science Lecturer"
+title                    : "Gabriel Asael Tarigan" # site name for <title> suffix, feed, manifest; homepage keeps its long seo_title
 masthead_title           : "Gabriel Asael Tarigan | AI & CS" # short form shown in top bar only
 title_separator          : "-"
 name                     : &name "Gabriel Asael Tarigan"

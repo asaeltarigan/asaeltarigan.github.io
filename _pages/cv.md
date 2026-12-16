@@ -2,6 +2,7 @@
 layout: archive
 title: "CV"
 permalink: /cv/
+description: "Full CV of Gabriel Asael Tarigan: education, academic appointments, publications, teaching, service, awards, and technical skills."
 author_profile: true
 classes: cv
 redirect_from:
