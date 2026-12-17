@@ -87,7 +87,7 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
     return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   }
   function bulletsOf(text) {
-    var m = text.match(/## What we built together\n([\s\S]*?)(?:\n## |$)/);
+    var m = text.match(/## (?:Shipped this week|What we built together)\n([\s\S]*?)(?:\n## |$)/);
     if (!m) return [];
     return m[1].split('\n').filter(function (l) { return l.indexOf('- ') === 0; })
       .map(function (l) { return l.slice(2).trim(); });
