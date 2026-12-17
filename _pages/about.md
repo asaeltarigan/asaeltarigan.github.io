@@ -11,7 +11,7 @@ redirect_from:
 
 <div class="hp-hero">
   <ul class="hp-facts">
-    <li><span class="hp-facts__k">M.Kom.</span> GPA 3.95 &middot; Summa Cum Laude</li>
+    <li><span class="hp-facts__k">M.Kom.</span> Summa Cum Laude</li>
     <li><span class="hp-facts__k">S.Kom.</span> Best Graduate</li>
     <li><span class="hp-facts__k">Peer reviewer</span> EMACS Journal</li>
     <li><span class="hp-facts__k">Published</span> IEEE &amp; journal papers</li>
