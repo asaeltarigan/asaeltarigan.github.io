@@ -2051,3 +2051,38 @@ html[data-theme="dark"] .btn--inverse { background: #8a5a1e !important; color: #
 .btn--inverse:hover { background: #7d5320 !important; color: #fffdf7 !important; border: none !important; }
 html[data-theme="dark"] .sidebar .author__urls-wrapper .btn--inverse:hover,
 html[data-theme="dark"] .btn--inverse:hover { background: #a06a26 !important; color: #fff8ee !important; border: none !important; }
+
+/* ============================================================
+   Phone sidebar (<=600px): centered editorial card
+   Photo on top, name/credentials/bio centered, Contact pill,
+   and the contact list opens in-flow under the button instead
+   of floating over the page.
+   NOTE: the grid placement props (grid-area / place-self) from
+   the mobile grid rule must be reset or the block children
+   shrink-to-fit (avatar collapses to 96px, left aligned).
+   ============================================================ */
+@media (max-width: 600px) {
+  .sidebar { padding: 22px 20px 22px !important; }
+  .sidebar > div[itemscope] { display: block !important; }
+  .sidebar .author__avatar { display: block !important; width: auto !important; float: none !important; padding: 0 !important; margin: 0 0 14px !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
+  .sidebar .author__avatar img { display: block !important; margin: 0 auto !important; width: 96px !important; height: 96px !important; border-radius: 22px !important; }
+  .sidebar .author__content { display: block !important; width: auto !important; padding: 0 !important; margin: 0 !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
+  .sidebar .author__name { margin: 0 !important; font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-size: 1.78rem !important; line-height: 1.04 !important; letter-spacing: 0 !important; text-align: center !important; }
+  .sidebar .author__name .author__credentials { display: block !important; margin: 8px 0 0 !important; font-size: 0.6rem !important; letter-spacing: 0.15em !important; }
+  .sidebar .author__bio { margin: 9px auto 0 !important; max-width: 29ch; font-size: 0.82rem !important; line-height: 1.45 !important; text-align: center !important; }
+  .sidebar .author__urls-wrapper { display: block !important; padding: 0 !important; margin: 18px 0 0 !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
+  .sidebar .author__urls-wrapper .btn { min-width: 136px; justify-content: center; padding: 0.58em 1.5em !important; border-radius: 10px !important; font-size: 0.8rem !important; letter-spacing: 0.02em !important; }
+  .sidebar .author__urls.social-icons {
+    position: static !important; width: auto !important; right: auto !important;
+    margin: 18px 0 0 !important; padding: 14px 2px 0 !important;
+    border: 0 !important; border-top: 1px solid rgba(206,188,166,.55) !important; border-radius: 0 !important;
+    background: transparent !important; box-shadow: none !important; text-align: left !important;
+  }
+  .sidebar .author__urls.social-icons::before,
+  .sidebar .author__urls.social-icons::after { display: none !important; content: none !important; }
+  .sidebar .author__urls.social-icons > li { display: flex !important; align-items: center; gap: 10px; white-space: normal !important; margin: 0 !important; padding: .12rem 0 !important; font-size: 0.84rem !important; }
+  .sidebar .author__urls.social-icons > li a { display: flex !important; align-items: center; gap: 10px; font-size: 0.84rem !important; padding: .34rem 0 !important; }
+  .sidebar .author__urls.social-icons i { width: 16px !important; text-align: center; font-size: 0.84rem !important; }
+  .sidebar .author__urls.social-icons > li.author__desktop + li:not(.author__desktop) { margin-top: 8px !important; padding-top: 8px !important; }
+  html[data-theme="dark"] .sidebar .author__urls.social-icons { border-top-color: rgba(216,185,143,.28) !important; }
+}
