@@ -114,7 +114,7 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
         weeks.push({ date: e.name.replace('.md', ''), items: b.slice(0, 4) });
       });
       if (!weeks.length) throw new Error('empty');
-      host.innerHTML = weeks.slice(0, 2).map(function (w) {
+      host.innerHTML = weeks.slice(0, 1).map(function (w) {
         return '<p class="hp-now__week"><strong>Week of ' + fmtDate(w.date) + '</strong> &middot; ' +
           '<a href="' + DIARY + '">build diary &rarr;</a></p>' +
           '<ul class="hp-now__list">' + w.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
