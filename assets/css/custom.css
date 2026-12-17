@@ -125,7 +125,7 @@ html[data-theme="dark"] .author__credentials { color: #94a3b8; }
   .sidebar .author__urls-wrapper { grid-column: 2; grid-row: 2; text-align: left; margin-top: 0.4rem; }
   /* Contact button: warm accent + site sans, matching links/buttons on the page */
   .sidebar .author__urls-wrapper .btn--inverse,
-  .btn--inverse { background: #96652c !important; color: #fffdf7 !important; border: none; padding: 0.42em 1.0em; border-radius: 8px;
+  .btn--inverse { background: #96652c !important; color: #fffdf7 !important; border: none !important; padding: 0.42em 1.0em; border-radius: 8px; display: inline-flex; align-items: center;
     font-family: "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, sans-serif !important;
     font-size: 0.76rem !important; font-weight: 600 !important; letter-spacing: 0.01em; line-height: 1.3; }
 }
@@ -2045,3 +2045,9 @@ html[data-theme="dark"] .btn--inverse { background: #8a5a1e !important; color: #
 .masthead .greedy-nav button .navicon::before,
 .masthead .greedy-nav button .navicon::after { background: #f3ede4 !important; border-radius: 2px; }
 .masthead .greedy-nav button.close .navicon { background: transparent !important; }
+
+/* Contact button hover + border kill (theme .btn--inverse sets border !important) */
+.sidebar .author__urls-wrapper .btn--inverse:hover,
+.btn--inverse:hover { background: #7d5320 !important; color: #fffdf7 !important; border: none !important; }
+html[data-theme="dark"] .sidebar .author__urls-wrapper .btn--inverse:hover,
+html[data-theme="dark"] .btn--inverse:hover { background: #a06a26 !important; color: #fff8ee !important; border: none !important; }
