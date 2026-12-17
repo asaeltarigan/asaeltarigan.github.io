@@ -85,10 +85,12 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
 <h2 class="cv-section">Where to find the work</h2>
 
 <p class="hp-links">
-<a href="{{ '/publications/' | relative_url }}">Publications</a> &middot;
-<a href="{{ '/cv/' | relative_url }}">CV</a> &middot;
-<a href="{{ site.author.googlescholar }}">Google Scholar</a> &middot;
-<a href="https://github.com/asaeltarigan">GitHub</a> &middot;
-<a href="https://www.linkedin.com/in/gabrielasael">LinkedIn</a> &middot;
+<a href="{{ '/publications/' | relative_url }}">Publications</a>
+<a href="{{ '/cv/' | relative_url }}">CV</a>
+<a href="{{ site.author.googlescholar }}">Google Scholar</a>
+<a href="https://www.researchgate.net/profile/Gabriel-Asael-Tarigan">ResearchGate</a>
+<a href="{{ site.author.orcid }}">ORCID</a>
+<a href="https://github.com/asaeltarigan">GitHub</a>
+<a href="https://www.linkedin.com/in/gabrielasael">LinkedIn</a>
 <a href="{{ site.author.medium }}">Medium</a>
 </p>
