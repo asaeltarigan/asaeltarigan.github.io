@@ -9,6 +9,19 @@ redirect_from:
   - /about.html
 ---
 
+<div class="hp-hero">
+  <div class="hp-hero__actions">
+    <a class="hp-btn hp-btn--solid" href="{{ '/publications/' | relative_url }}">Explore research &rarr;</a>
+    <a class="hp-btn" href="{{ '/portfolio/' | relative_url }}">Live demos &amp; code &rarr;</a>
+  </div>
+  <ul class="hp-facts">
+    <li><span class="hp-facts__k">M.Kom.</span> GPA 3.95 &middot; Summa Cum Laude</li>
+    <li><span class="hp-facts__k">S.Kom.</span> Best Graduate</li>
+    <li><span class="hp-facts__k">Peer reviewer</span> EMACS Journal</li>
+    <li><span class="hp-facts__k">Published</span> IEEE &amp; journal papers</li>
+  </ul>
+</div>
+
 I started teaching before it was ever a job. Sunday school classes on the weekends, private tutoring after school, and the honest reason I kept at it is that teaching turned out to be how I learned things myself. There's no feeling like watching someone finally grow. That same feeling still runs everything I do now.
 
 Today I'm a computer science lecturer at [BINUS University](https://www.binus.ac.id), where I have taught since 2025. I serve as a [Lecturer Specialist](https://socs.binus.ac.id/artificial-intelligence/people/gabriel-asael-tarigan-s-kom-m-kom/) in the Artificial Intelligence (AI) Program, School of Computer Science. I design the program's core AI/ML curriculum and build the systems that run it: competition platforms, automated evaluation portals, interactive tools students can tinker with. I also mentor student teams and national competition squads.
@@ -49,11 +62,73 @@ Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy M
   <article class="hp-system">
     <div class="hp-system__tag">{{ item.tag }}</div>
     <h3 class="hp-system__name"><a href="{{ item.url | relative_url }}">{{ item.name }}</a></h3>
+    {% if item.problem %}
+    <dl class="hp-case">
+      <div><dt>Problem</dt><dd>{{ item.problem }}</dd></div>
+      <div><dt>Approach</dt><dd>{{ item.approach }}</dd></div>
+      <div><dt>Outcome</dt><dd>{{ item.outcome }}</dd></div>
+    </dl>
+    {% else %}
     <p class="hp-system__desc">{{ item.description }}</p>
-    <span class="hp-system__link">{{ item.link_label }} &rarr;</span>
+    {% endif %}
+    <span class="hp-system__link"><a href="{{ item.url | relative_url }}">{{ item.link_label }} &rarr;</a></span>
   </article>
 {% endfor %}
 </div>
+
+<h2 class="cv-section">Currently building</h2>
+
+<div class="hp-now" id="hp-now"><p class="hp-now__week">Loading the latest build diary entries&hellip;</p></div>
+<script>
+(function () {
+  var host = document.getElementById('hp-now');
+  if (!host || !window.fetch) return;
+  var API = 'https://api.github.com/repos/asaeltarigan/build-diary/contents/entries';
+  var DIARY = 'https://github.com/asaeltarigan/build-diary';
+  function esc(s) { var e = document.createElement('span'); e.textContent = s; return e.innerHTML; }
+  function fmtDate(name) {
+    var d = new Date(name.replace('.md', '') + 'T00:00:00');
+    return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  }
+  function bulletsOf(text) {
+    var m = text.match(/## What we built together\n([\s\S]*?)(?:\n## |$)/);
+    if (!m) return [];
+    return m[1].split('\n').filter(function (l) { return l.indexOf('- ') === 0; })
+      .map(function (l) { return l.slice(2).trim(); });
+  }
+  fetch(API, { headers: { Accept: 'application/vnd.github+json' } })
+    .then(function (r) { if (!r.ok) throw new Error('api'); return r.json(); })
+    .then(function (items) {
+      if (!Array.isArray(items)) throw new Error('shape');
+      var files = items.filter(function (f) { return /^\d{4}-\d{2}-\d{2}\.md$/.test(f.name); })
+        .sort(function (a, b) { return a.name < b.name ? 1 : -1; }).slice(0, 3);
+      return Promise.all(files.map(function (f) {
+        return fetch(f.download_url).then(function (r) { return r.text(); })
+          .then(function (t) { return { name: f.name, text: t }; });
+      }));
+    })
+    .then(function (entries) {
+      var weeks = [], prev = null;
+      entries.forEach(function (e) {
+        var b = bulletsOf(e.text);
+        if (!b.length) return;
+        var sig = b.join('|');
+        if (sig === prev) return;
+        prev = sig;
+        weeks.push({ date: e.name.replace('.md', ''), items: b.slice(0, 4) });
+      });
+      if (!weeks.length) throw new Error('empty');
+      host.innerHTML = weeks.slice(0, 2).map(function (w) {
+        return '<p class="hp-now__week"><strong>Week of ' + fmtDate(w.date) + '</strong> &middot; ' +
+          '<a href="' + DIARY + '">build diary &rarr;</a></p>' +
+          '<ul class="hp-now__list">' + w.items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul>';
+      }).join('');
+    })
+    .catch(function () {
+      host.innerHTML = '<p class="hp-now__week"><a href="' + DIARY + '">See what shipped this week in the build diary &rarr;</a></p>';
+    });
+})();
+</script>
 
 <h2 class="cv-section">Industrial Instructor</h2>
 

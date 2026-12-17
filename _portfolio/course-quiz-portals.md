@@ -24,7 +24,7 @@ Each course gets its own portal; all are built on the same FastAPI foundation an
 - **Speech Recognition** — session quizzes plus a graded recall set
 - **NLP** — text preprocessing, named entity recognition, plus a seven-game preprocessing playground
 - **Machine Learning** — sessions 17 to 22: Markov decision processes, introduction to ML, linear regression, decision trees, KNN, neural networks
-- **MLOps** — recall sessions covering data management and sessions 1 to 6
+- **MLOps** — recall sessions covering data management, sessions 1 to 6, and machine learning interoperability (session 10)
 - **Intelligent Automation** — risks in HR
 - **Exam preparation** — pre-UTS and pre-final review sets
 
