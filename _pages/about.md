@@ -10,10 +10,6 @@ redirect_from:
 ---
 
 <div class="hp-hero">
-  <div class="hp-hero__actions">
-    <a class="hp-btn hp-btn--solid" href="{{ '/publications/' | relative_url }}">Explore research &rarr;</a>
-    <a class="hp-btn" href="{{ '/portfolio/' | relative_url }}">Live demos &amp; code &rarr;</a>
-  </div>
   <ul class="hp-facts">
     <li><span class="hp-facts__k">M.Kom.</span> GPA 3.95 &middot; Summa Cum Laude</li>
     <li><span class="hp-facts__k">S.Kom.</span> Best Graduate</li>
