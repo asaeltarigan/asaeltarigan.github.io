@@ -635,8 +635,8 @@ a:hover, a:focus { color: var(--ds-accent-strong); }
    two-column layout also needs both widths set together or the main card wraps
    below the sidebar (hit 8 Oct 2026). */
 @media (min-width: 925px) {
-  .sidebar { width: 19%; }
-  .page, .archive { width: 79%; }
+  .sidebar { width: 20%; }
+  .page, .archive { width: 78%; }
 }
 
 /* Sidebar type scale (taller name -> muted details, 8 Oct 2026) */
@@ -2085,4 +2085,9 @@ html[data-theme="dark"] .btn--inverse:hover { background: #a06a26 !important; co
   .sidebar .author__urls.social-icons i { width: 16px !important; text-align: center; font-size: 0.84rem !important; }
   .sidebar .author__urls.social-icons > li.author__desktop + li:not(.author__desktop) { margin-top: 8px !important; padding-top: 8px !important; }
   html[data-theme="dark"] .sidebar .author__urls.social-icons { border-top-color: rgba(216,185,143,.28) !important; }
+}
+
+/* Desktop sidebar breathing room: wider card + more padding around content */
+@media (min-width: 1080px) {
+  .sidebar { padding: 26px 22px 22px !important; }
 }
