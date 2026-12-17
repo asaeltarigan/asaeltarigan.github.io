@@ -1807,7 +1807,7 @@ html[data-theme="dark"] .page__footer a:visited { color: #c9c2b6 !important; }
 .sidebar { padding-left: 17px !important; padding-right: 17px !important; }
 .sidebar .author__content { padding-left: 0 !important; padding-right: 0 !important; }
 .sidebar .author__name {
-  font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif !important;
   font-weight: 400 !important;
   font-size: 1.60rem !important;
   letter-spacing: 0 !important;
@@ -2067,7 +2067,7 @@ html[data-theme="dark"] .btn--inverse:hover { background: #a06a26 !important; co
   .sidebar .author__avatar { display: block !important; width: auto !important; float: none !important; padding: 0 !important; margin: 0 0 14px !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
   .sidebar .author__avatar img { display: block !important; margin: 0 auto !important; width: 96px !important; height: 96px !important; border-radius: 22px !important; }
   .sidebar .author__content { display: block !important; width: auto !important; padding: 0 !important; margin: 0 !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
-  .sidebar .author__name { margin: 0 !important; font-family: "Instrument Serif", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-size: 1.78rem !important; line-height: 1.04 !important; letter-spacing: 0 !important; text-align: center !important; }
+  .sidebar .author__name { margin: 0 !important; font-family: "Source Serif 4", Georgia, "Times New Roman", serif !important; font-weight: 400 !important; font-size: 1.78rem !important; line-height: 1.04 !important; letter-spacing: 0 !important; text-align: center !important; }
   .sidebar .author__name .author__credentials { display: block !important; margin: 8px 0 0 !important; font-size: 0.6rem !important; letter-spacing: 0.15em !important; }
   .sidebar .author__bio { margin: 9px auto 0 !important; max-width: 29ch; font-size: 0.82rem !important; line-height: 1.45 !important; text-align: center !important; }
   .sidebar .author__urls-wrapper { display: block !important; padding: 0 !important; margin: 18px 0 0 !important; text-align: center !important; grid-area: auto !important; place-self: auto !important; }
@@ -2090,4 +2090,16 @@ html[data-theme="dark"] .btn--inverse:hover { background: #a06a26 !important; co
 /* Desktop sidebar breathing room: wider card + more padding around content */
 @media (min-width: 1080px) {
   .sidebar { padding: 26px 22px 22px !important; }
+}
+
+/* Sidebar name face: Source Serif 4 (classical book serif; replaced Instrument Serif) */
+.sidebar .author__name {
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif !important;
+  font-weight: 600 !important;
+  font-size: 1.26rem !important;
+  letter-spacing: 0 !important;
+  line-height: 1.1 !important;
+}
+@media (max-width: 600px) {
+  .sidebar .author__name { font-size: 1.56rem !important; line-height: 1.08 !important; }
 }
