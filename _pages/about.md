@@ -14,7 +14,7 @@ redirect_from:
     <li><span class="hp-facts__k">M.Sc.</span> Summa Cum Laude</li>
     <li><span class="hp-facts__k">B.Sc.</span> Best Graduate</li>
     <li><span class="hp-facts__k">Peer reviewer</span> EMACS Journal</li>
-    <li><span class="hp-facts__k">Published</span> IEEE &amp; journal papers</li>
+    <li><span class="hp-facts__k">Session chair</span> ICCSCI</li>
   </ul>
 </div>
 
@@ -23,15 +23,6 @@ I started teaching before it was ever a job. Sunday school classes on the weeken
 Today I'm a computer science lecturer at [BINUS University](https://www.binus.ac.id), where I have taught since 2025. I serve as a [Lecturer Specialist](https://socs.binus.ac.id/artificial-intelligence/people/gabriel-asael-tarigan-s-kom-m-kom/) in the Artificial Intelligence (AI) Program, School of Computer Science. I design the program's core AI/ML curriculum and build the systems that run it: competition platforms, automated evaluation portals, interactive tools students can tinker with. I also mentor student teams and national competition squads.
 
 Before I joined the faculty I was selected for Google & GoTo's Bangkit Academy Machine Learning Cohort in 2022, from more than 63,000 applicants, and I hold BINUS's Faculty Development Program (FDP) scholarship, which funded my master's degree in full.
-
-<ul class="role-chips">
-<li>Lecturer Specialist, AI Program, School of Computer Science</li>
-<li>Curriculum author, AI Program</li>
-<li>Coordinator, ARISE &amp; AIPLEX national competitions</li>
-<li>Peer reviewer, EMACS Journal</li>
-<li>Session chair, ICCSCI</li>
-<li>CIPHER 2026 AI Hive coordinator</li>
-</ul>
 
 <h2 class="cv-section">What I'm working on</h2>
 
